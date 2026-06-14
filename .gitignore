@@ -1,0 +1,10 @@
+__pycache__/
+*.pth
+venv/
+.env
+.DS_Store
+__pycache__/
+*.pth
+venv/
+.env
+.DS_Store
